@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "a",
+        "edad": 5,
+        "gasto": 32.0
+    },
+    {
+        "nombre": "b",
+        "edad": 4,
+        "gasto": 27.0
+    },
+    {
+        "nombre": "c",
+        "edad": 4,
+        "gasto": 5.0
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "titulo": "tt",
+        "autor": "rr",
+        "precio": 2500,
+        "copias": 1
+    },
+    {
+        "titulo": "bavbb",
+        "autor": "lpipo",
+        "precio": 6000,
+        "copias": 8
+    },
+    {
+        "titulo": "poop",
+        "autor": "loop",
+        "precio": 3000,
+        "copias": 6
+    },
+    {
+        "titulo": "A",
+        "autor": "NH",
+        "precio": 89565,
+        "copias": 5
+    }
+]
