@@ -4,7 +4,8 @@ from collections import Counter
 def leer_clientes(archivo="clientes.json" ):
     try:
         with open(archivo, "r", encoding="utf-8") as f:
-            return json.load(f) 
+            clientes = json.load(f)
+            return clientes
     except FileNotFoundError:
         return[]
 
@@ -23,7 +24,6 @@ def cargar_clientes(clientes):
         else:
             print("ingrese la cantidad de clientes: ")
     for i in range(cantidad):
-        
         while True:
             try:
                 nombre = input("ingresar nombre: ")

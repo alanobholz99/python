@@ -82,13 +82,20 @@ def menu():
     opcion = input("ingrese la opcion que quiere: ")
 
     if opcion == "1":
+        numeros = leer()
+        main(numeros)
+    elif opcion == "2":
+        x = main(numeros)
+        print(x)
+    elif opcion == "3":
+        numeros = guardar()
+        print("guardado")
 
-        
 
 
 
 
 
 if __name__=="__main__":
-    main()
+    menu()
 

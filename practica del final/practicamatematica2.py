@@ -21,4 +21,4 @@ def entrada():
     print(par)
         
 if __name__=="__main__":
-    entrada()    
+    entrada()
